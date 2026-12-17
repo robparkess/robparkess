@@ -95,8 +95,8 @@ Leading data analytics and reporting across multiple UK and Irish venues, with r
 
 ## Connect With Me
 
-I'm interested in sports analytics, football recruitment, data science and opportunities to apply analytical methods to real world sporting challenges.
+I'm always interested in connecting with people working in sports analytics, football recruitment, data science and performance analysis.
 
-[![GitHub](https://img.shields.io/badge/GitHub-robparkess-181717?style=for-the-badge&logo=github)](https://github.com/robparkess)
+**Email:** [rob.parkes1511@gmail.com](mailto:rob.parkes1511@gmail.com)
 
-[![ScoutIQ](https://img.shields.io/badge/ScoutIQ-Live_Platform-16a34a?style=for-the-badge)](https://scoutiq-analytics.lovable.app)
+**LinkedIn:** [linkedin.com/in/rob-parkes-a49227283](https://www.linkedin.com/in/rob-parkes-a49227283/)
