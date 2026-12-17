@@ -1,11 +1,16 @@
 # About Me:
-I’m Rob, a sports data analyst focused on building end to end analytics workflows that turn raw data into practical decision making tools.
 
-I recently completed my MSc in Data Analytics in Sport at TU Dublin, where my work centres on football event data, pipeline design, and applied performance analysis.
+I'm Rob, a Sports Data Analyst focused on building end to end analytics workflows that transform raw data into practical decision making tools.
 
-My thesis project was a five-dashboard Tableau tool built with the Irish Football Association to help their coaching staff prepare for a competitive campaign. A redacted version is pinned below: [thesis-ifa-tactical-dashboard-suite](https://github.com/robparkess/thesis-ifa-tactical-dashboard-suite).
+I recently completed my MSc in Data Analytics in Sport at TU Dublin, where my work centred on football event data, pipeline design and applied performance analysis.
 
-I work as Head of Data Analytics at Blue Martini Group, leading reporting, performance tracking, and dashboard development across multiple UK and Irish venues.
+My projects combine sports analytics, data engineering and statistical modelling. My work includes developing ScoutIQ, a football recruitment intelligence platform that uses performance metrics, positional benchmarking and recruitment scoring to evaluate players across 680 player profiles.
+
+My thesis project involved developing a five dashboard Tableau tool with the Irish Football Association to help their coaching staff prepare for a competitive campaign.
+
+I currently work as Head of Data Analytics at Blue Martini Group, leading reporting, performance tracking and dashboard development across multiple UK and Irish venues.
+
+**Core interests:** Sports Analytics, Football Recruitment, Data Engineering, Performance Analysis and Business Intelligence.
 
 ## Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rob-parkes-a49227283) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rob.parkes@icloud.com) 
